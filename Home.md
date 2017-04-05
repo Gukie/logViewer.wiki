@@ -9,6 +9,7 @@ This project is mainly to make a real-time demo system to do following things:
 
 ---
 Main flow:
+  
 数据采集 --> 数据接入 --> 流式计算 -->数据持久化 --> 数据展现
 
 ---
