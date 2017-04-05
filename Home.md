@@ -11,3 +11,7 @@ The tech list to use:
 1. ELK
 2. Flume (Not sure)
 3. Kafka (Not sure)
+
+refer: 
+有道云笔记:
+  <大数据架构：flume-ng+Kafka+Storm+HDFS 实时系统组合>
