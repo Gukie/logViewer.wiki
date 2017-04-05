@@ -14,7 +14,7 @@ Main flow:
 
 ---
 The tech list to use:
-1. Flume: 数据采集
+1. LogStash: 数据采集
 2. Kafka: 数据采集速度 跟 数据处理速度有可能是不同步的；所以使用Kafka做一下缓冲
 3. Storm: 对采集到的数据进行 实时分析
 4. Elastic: 数据持久化
